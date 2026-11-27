@@ -1,4 +1,4 @@
-About Me
+<b>About Me</b><br>
 A passionate Full Stack Software Developer from Havana, Cuba, with experience in software development since 2016. I specialize in building web applications, designing and consuming REST APIs, integrating messaging and AI services, and connecting software with hardware. I’m continuously learning and looking for new challenges in the tech industry.
 
 🌍 Based in Cuba · Available for remote work with international teams<br>
